@@ -1,1 +1,2 @@
 - [ ] Immutable Queue
+- [ ] Immutable `sorting`
