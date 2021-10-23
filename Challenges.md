@@ -1,2 +1,3 @@
 - [ ] Immutable Queue
 - [ ] Immutable `sorting`
+- [ ] Safe, immutable graphs
